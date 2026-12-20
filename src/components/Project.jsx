@@ -96,7 +96,7 @@ function Project() {
       </div>
       <div className='nav'>
         <Button variant='contained' onClick={handleIntern}>Intern Projects</Button>
-        <Button variant='contained' onClick={handleResearch}>Research and Paper Publishments</Button>
+        <Button variant='contained' onClick={handleResearch}>Research and Paper Publishment</Button>
         <Button variant='contained' onClick={handleGames}>Games</Button>
 
       </div>

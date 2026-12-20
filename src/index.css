@@ -130,8 +130,10 @@ body,
 
   .nameTitle{
     justify-content: center;
-    font-size: clamp(0.95rem, 3vw, 1.1rem);
+    font-size: clamp(1.5rem, 6vw, 2.5rem) !important;
     margin: 5px;
+    width: 100%;
+    letter-spacing: 0;
     white-space: nowrap;
   }
 
@@ -141,6 +143,7 @@ body,
     line-height: 1.7;
     font-size: 0.5rem;
   }
+
 }
 .introText{
   flex: 1;
@@ -359,8 +362,16 @@ body,
   width: 150px;
   height: 150px;
   margin: 20% auto;
-  border: 2px solid #8EDCE6;
+  border: 3px solid #8EDCE6;
   border-radius: 50%;
+  
+}
+.pic img {
+    width: 100%;
+    height: 100%;
+  border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
 }
 .abtDiv{
   background-color: #123A43;
@@ -489,7 +500,7 @@ body,
     justify-content: space-between;
     margin: 0 !important;
     width: 360px;
-    height: 150px;
+    height: 180px;
     box-sizing: border-box;
     border: 1px solid rgba(79, 209, 197, 0.3);
     border-radius: 15px !important;
@@ -688,9 +699,10 @@ body,
   margin-left: 6%;
   animation: fadeUp 2s ease-in-out 2.5s both;
 }
-@media screen and (max-width: 940px) {
+@media (max-width: 940px) {
   .dispcard{
     flex-direction: column;
+    width: 95% !important;
   }
   .fh2{
     font-size: larger;
@@ -698,6 +710,26 @@ body,
   .sh2{
     font-size: large;
   }
+
+  .abtDiv{
+    width: 95%;
+  }
+  .skillCard {
+        width: 90%;
+        min-height: 300px;
+        height: auto;
+        padding: 15px;
+    }
+
+    .skillCard .MuiCardContent-root {
+        padding: 20px;
+    }
+
+    .spic {
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
 }
 body {
     margin: 0;

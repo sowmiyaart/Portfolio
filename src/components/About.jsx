@@ -10,10 +10,7 @@ import ai from '../assets/ai.jpg'
 import { GitHub } from '@mui/icons-material';
 import { LinkedIn } from '@mui/icons-material';
 import {IconButton} from '@mui/material';
-// import {SchoolOutlinedIcon} from '@mui/icons-material';
-// import {ExploreOutlinedIcon} from '@mui/icons-material';
-// import {CodeOutlinedIcon} from '@mui/icons-material';
-
+import profilePic from '../assets/image.jpg';
 
 function About() {
     const [intro, setIntro] = useState(true)
@@ -36,11 +33,11 @@ function About() {
     }
   return (
     <div className="wholeAbt">
-        <Link to="/"><ArrowBack style={{position:"fixed", color:"white", top:"22px", left:"22px"}} fontSize="large"/></Link>
+        <Link to="/"><ArrowBack style={{position:"fixed", zIndex:5 ,color:"white", top:"22px", left:"22px"}} fontSize="large"/></Link>
         
         <div className='profileCard'>
             <h2>PROFILE</h2>
-            <div className='pic'></div>
+            <div className='pic'><img src={profilePic} alt="Sowmiya's profile" /></div>
             <h2>Sowmiya Jayakumar</h2>
             <h4>Engineering Student & Developer</h4>
             <div className='roles'>
@@ -83,7 +80,7 @@ function About() {
                         </CardContent>
                     </Card><br />
                 </div>
-                <Button className='btn' variant='contained' component='a' href='./public/Resume.pdf' target='_blank' rel='noopener noreferrer'>View Resume</Button>
+                <Button className='btn' variant='contained' component='a' href='/Resume.pdf' target='_blank' rel='noopener noreferrer'>View Resume</Button>
                 <Button variant='outlined'><Link to={'/project'}>View My Work</Link></Button>
             </div>}
 
@@ -134,6 +131,7 @@ function About() {
                         <img className="spic" src={ai} alt="AI and machine learning" />
                     </Card>
                 </div>
+
             </div>}
     </div>
   )
