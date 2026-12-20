@@ -1,13 +1,9 @@
 import React from 'react'
-import { useState ,useRef, useEffect } from 'react'
-// import { Link } from 'react-router-dom'
-// import Robot from './Robot'
 import Robot1 from './Robot1'
-import NavigationCard from './NavigationCard'
-import { div } from 'three/src/nodes/TSL.js'
+import { useNavigate } from 'react-router-dom'
 
 function HeroPort() {
-  const [showNav, setShowNav] = useState(false)
+  const navigate = useNavigate();
   return (
     <div className='heroPort'>
       <div className='introText'>
@@ -28,12 +24,14 @@ function HeroPort() {
           <span>y</span>
           <span>a</span>
         </h1>
-        <h3>Let's explore about me a bit more here</h3>
-        <h4>Just Click the Robot and Explore</h4>
+        <h2>A <span>developer</span> and tech enthusiast exploring the world of <span>Software Engineering</span> and <span>AI</span>.</h2>
+        <h3>Just Click the Robot and Explore</h3>
       </div>
       <div className='robotArea'>
-        <Robot1 onRobotClick={() => setShowNav(prev => !prev)}/>
-        {showNav && <NavigationCard />}
+        <Robot1 onRobotClick={() =>{
+          navigate('/about')
+        }}/>
+        <div className="robotHint">Click me!</div>
       </div>
     </div>
   )

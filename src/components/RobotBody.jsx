@@ -33,9 +33,8 @@ function RobotBody({onRobotClick}) {
     })
 
   return (
-    <group ref={robotRef} position={[20, 0, 0]} rotation={[0, 0, 0]} onPointerOver={() => setHovered(true)} onPointerOut={() => setHovered(false)} onClick={onRobotClick} >
+    <group ref={robotRef} position={[0, 0, 0]} rotation={[0, 0, 0]} onPointerOver={() => setHovered(true)} onPointerOut={() => setHovered(false)} onClick={onRobotClick} >
         <mesh position={[0,-5,0]}>
-            {/* <boxGeometry args={[18,13,13]}/> */}
             <RoundedBox args={[14,10,9]} radius={2.5} smoothness={6}/>
             <meshStandardMaterial color="#AFCFD2" roughness={0.28} metalness={0.8}/>
         </mesh>
